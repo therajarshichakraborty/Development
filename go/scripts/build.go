@@ -14,7 +14,7 @@ func main(){
 		fmt.Println("Build failed:", err)		
 		return
 	}
-
-		fmt.Println("Build successful!")
+	
+	fmt.Println("Build successful!")
 }
 
